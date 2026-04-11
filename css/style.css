@@ -1,0 +1,29 @@
+h1{
+    color: black;
+    background-color: pink;
+    border: 5px solid palevioletred;
+    border-radius: 5px;
+    padding: 20px solid pink ;
+    font-size: 40px;
+
+}
+h2{
+    color: rgb(230, 145, 159);
+    border-left: 6px solid palevioletred;
+}
+
+h3{
+    color: rgb(230, 145, 159);
+}
+
+*{
+    margin-top: 0;
+    margin-right: 0;
+    margin-left: 0;
+}
+
+#container{
+background-color: rgb(138, 73, 80);
+margin: 0 auto;
+width: 70%;
+}
